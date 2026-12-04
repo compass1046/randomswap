@@ -1,0 +1,28 @@
+# Build output
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local run files
+run/
+logs/
+*.log
+
+# Local archives / backups
+*.zip
+!gradle/wrapper/gradle-wrapper.jar
+
+# Environment
+.env
+*.local
